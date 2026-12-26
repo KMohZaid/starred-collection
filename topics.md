@@ -309,7 +309,7 @@
 
 ## archlinux 
 
-- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - HyprFlux : Minimal, productive, elegant, and fast
+- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - A complete, themed Hyprland desktop on Arch Linux
 - [Morganamilo/paru](https://github.com/Morganamilo/paru) - Feature packed AUR helper
 - [adi1090x/rofi](https://github.com/adi1090x/rofi) - A huge collection of Rofi based custom Applets, Launchers & Powermenus.
 
@@ -443,6 +443,7 @@
 
 ## claude 
 
+- [pmdnawaz1/synckey](https://github.com/pmdnawaz1/synckey) - One API key for every AI provider - OpenAI-compatible gateway with auto-failover, tier fallback and a deferred request queue
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [cglremrcn/pixlings](https://github.com/cglremrcn/pixlings) - A pixel creature that lives above your Claude Code prompt: prompt cache countdown, wakes Claude when your limit resets, sound on every OS, and an eye roll for every "You're absolutely right".
 - [danielxxomg/opencode-commandcode-provider](https://github.com/danielxxomg/opencode-commandcode-provider) - ⚡ Production-ready Command Code provider for OpenCode (v1 & v2) — 67+ models, real-time auto-discovery, smart retry with jitter, and Plan Mode context
@@ -700,6 +701,7 @@
 
 ## fastapi 
 
+- [pmdnawaz1/synckey](https://github.com/pmdnawaz1/synckey) - One API key for every AI provider - OpenAI-compatible gateway with auto-failover, tier fallback and a deferred request queue
 - [ra83205/google-bard-api](https://github.com/ra83205/google-bard-api) - This project provides a FastAPI wrapper for interacting with Google Bard, a conversational AI by Google. It allows users to send messages to Google Bard and receive responses through a simple API.
 
 ## firefox 
@@ -997,7 +999,7 @@
 - [4rtemis-4rrow/dotfiles](https://github.com/4rtemis-4rrow/dotfiles) - 
 - [ErikReider/SwayNotificationCenter](https://github.com/ErikReider/SwayNotificationCenter) - A simple GTK based notification daemon for any Wayland compositor
 - [Jacksaur/Gorgeous-GRUB](https://github.com/Jacksaur/Gorgeous-GRUB) - Collection of decent Community-made GRUB themes. Contributions welcome!
-- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - HyprFlux : Minimal, productive, elegant, and fast
+- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - A complete, themed Hyprland desktop on Arch Linux
 - [adi1090x/rofi](https://github.com/adi1090x/rofi) - A huge collection of Rofi based custom Applets, Launchers & Powermenus.
 - [drogonframework/drogon](https://github.com/drogonframework/drogon) - Drogon: A C++14/17/20 based HTTP web application framework running on Linux/macOS/Unix/Windows
 - [pystardust/ani-cli](https://github.com/pystardust/ani-cli) - A cli tool to browse and play anime
@@ -1010,6 +1012,7 @@
 
 ## llm 
 
+- [pmdnawaz1/synckey](https://github.com/pmdnawaz1/synckey) - One API key for every AI provider - OpenAI-compatible gateway with auto-failover, tier fallback and a deferred request queue
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [danielxxomg/opencode-commandcode-provider](https://github.com/danielxxomg/opencode-commandcode-provider) - ⚡ Production-ready Command Code provider for OpenCode (v1 & v2) — 67+ models, real-time auto-discovery, smart retry with jitter, and Plan Mode context
 - [mem0ai/mem0](https://github.com/mem0ai/mem0) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
@@ -1176,6 +1179,7 @@
 
 ## openai 
 
+- [pmdnawaz1/synckey](https://github.com/pmdnawaz1/synckey) - One API key for every AI provider - OpenAI-compatible gateway with auto-failover, tier fallback and a deferred request queue
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) - The agent that grows with you
 - [devanshug2307/Awesome-AI-Image-Prompts](https://github.com/devanshug2307/Awesome-AI-Image-Prompts) - 1,000+ curated AI image prompts, including copy-ready JSON prompts for OpenAI image tools, product photography, portraits, character design, and more.
 - [xtekky/gpt4free](https://github.com/xtekky/gpt4free) - The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
@@ -1184,7 +1188,7 @@
 
 ## operating-system 
 
-- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - HyprFlux : Minimal, productive, elegant, and fast
+- [ahmad9059/HyprFlux](https://github.com/ahmad9059/HyprFlux) - A complete, themed Hyprland desktop on Arch Linux
 
 ## osint 
 
@@ -1407,6 +1411,7 @@
 
 ## python 
 
+- [pmdnawaz1/synckey](https://github.com/pmdnawaz1/synckey) - One API key for every AI provider - OpenAI-compatible gateway with auto-failover, tier fallback and a deferred request queue
 - [kurigram-org/kuricrypt](https://github.com/kurigram-org/kuricrypt) - Fast and Portable Cryptography Extension Library for Kurigram
 - [Zulut30/premium-telegram-emoji](https://github.com/Zulut30/premium-telegram-emoji) - Verified Telegram custom emoji catalog and portable Agent Skill. Meaning-aware selection, stable application styles, Windows/macOS/Linux.
 - [abbosahmad/telegram-premium-emojis](https://github.com/abbosahmad/telegram-premium-emojis) - The complete toolkit & AI Agent Skill for Telegram Bot Premium Custom Emojis, Aiogram 3 card UI, inline button custom emoji icons, and pack scanning.
