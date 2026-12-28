@@ -193,6 +193,7 @@
 - [termux](#termux)
 - [testing](#testing)
 - [text-to-speech](#text-to-speech)
+- [tiktok](#tiktok)
 - [tui](#tui)
 - [twitter](#twitter)
 - [typescript](#typescript)
@@ -1199,6 +1200,7 @@
 
 ## others 
 
+- [Latrixz/streamlah](https://github.com/Latrixz/streamlah) - Streamlah: one app for films, shows, anime, manga, novels, live TV and music, from CloudStream, Stremio, Nuvio, Aniyomi, Mihon, LNReader, Sora and more, on Android, Android TV, iPhone, Mac, Windows an
 - [teidesu/inugram](https://github.com/teidesu/inugram) - a very cool and dog-pilled fork (or rather, patchset) of Telegram Android
 - [seirenkr/OGInstagram](https://github.com/seirenkr/OGInstagram) - Instagram embed proxy for Discord, Telegram, and anything that supports Open Graph or ActivityPub — rich previews with media, caption, and stats.
 - [Lainmode/InstagramEmbed-vxinstagram](https://github.com/Lainmode/InstagramEmbed-vxinstagram) - 
@@ -1660,6 +1662,10 @@
 ## text-to-speech 
 
 - [eduardolat/kokoro-web](https://github.com/eduardolat/kokoro-web) - 🔊 Kokoro Web: Free AI text-to-speech, online or self-hosted, OpenAI compatible!
+
+## tiktok 
+
+- [Mak5er/Downloader-Bot](https://github.com/Mak5er/Downloader-Bot) - Social media downloader Bot on Telegram
 
 ## tui 
 
