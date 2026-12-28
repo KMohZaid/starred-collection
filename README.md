@@ -199,6 +199,7 @@
 
 ## Kotlin 
 
+- [Latrixz/streamlah](https://github.com/Latrixz/streamlah) - Streamlah: one app for films, shows, anime, manga, novels, live TV and music, from CloudStream, Stremio, Nuvio, Aniyomi, Mihon, LNReader, Sora and more, on Android, Android TV, iPhone, Mac, Windows an
 - [teidesu/inugram](https://github.com/teidesu/inugram) - a very cool and dog-pilled fork (or rather, patchset) of Telegram Android
 - [Reiux/lumen-android](https://github.com/Reiux/lumen-android) - Open-source Android app for backing up photos and videos to Google Photos in full original quality.
 - [keiyoushi/extensions-source](https://github.com/keiyoushi/extensions-source) - Source code of extensions in https://github.com/keiyoushi/extensions
